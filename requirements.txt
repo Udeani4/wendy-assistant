@@ -1,0 +1,8 @@
+claude-agent-sdk
+SpeechRecognition
+pyaudio
+pyttsx3
+comtypes        # Windows speech engine (SAPI) - also pulled in by pyttsx3
+faster-whisper  # offline speech-to-text
+numpy
+pyperclip       # type_text pastes via the clipboard (handles any character)
